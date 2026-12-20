@@ -10,6 +10,17 @@
       "edSignature": "hNr+EAkBIT79D05f6nuGV1hmPIGLrSL1Xk26/QX0GvPJcsbMtnTHS/p85eBchsnoRP0w8PJwKm861OdMxwSCDQ==",
       "minimumSystemVersion": "15.0",
       "notes": "First test build of StorePeak\n\n- Test release to check signing, notarization and Sparkle updates end to end."
+    },
+    {
+      "version": "1.0.0-beta2",
+      "build": "202612201254",
+      "channel": "beta",
+      "publishedAt": "2026-12-20T13:03:57.569Z",
+      "downloadUrl": "https://github.com/roytolab/storepeak-releases/releases/download/v1.0.0-beta2/StorePeak.dmg",
+      "length": 9227667,
+      "edSignature": "GERzPB+Wj9A4+edvY9GxpUy3AqFV8YpQ+vyQVVuvZSt+xHX2A3erM3p9s27Ej+LVuhYVEz9uFCF+aH06tth/Dw==",
+      "minimumSystemVersion": "15.0",
+      "notes": "StorePeak 1.0.0 beta 2\n\n- The keyword table shows general difficulty; your app's difficulty is in the keyword's detail panel.\n- Popularity shows \"Unknown\" instead of \"Measuring…\" forever when it can't be measured right now.\n- Settings shows what your subscription is, even for plans without a payment.\n- Small fixes on the sign-in screen and the App Store card."
     }
   ]
 }
