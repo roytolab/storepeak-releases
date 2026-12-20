@@ -54,6 +54,17 @@
       "edSignature": "zmV6xk50Km5XbRLmiG1dWkQlmPiV2J9eVmCvQj6V2uVuLSuIou82wSAWV6IHWizBQuZII4mY6xufhXBApq6rBA==",
       "minimumSystemVersion": "15.0",
       "notes": "StorePeak 1.0.0 beta 5\n\n- Fixes StorePeak freezing after \"Share anonymous usage data\" was turned on in Settings.\n- Turning on crash reports or usage data in Settings now takes effect right away."
+    },
+    {
+      "version": "1.0.0-beta6",
+      "build": "202612201839",
+      "channel": "beta",
+      "publishedAt": "2026-12-20T18:49:48.025Z",
+      "downloadUrl": "https://github.com/roytolab/storepeak-releases/releases/download/v1.0.0-beta6/StorePeak.dmg",
+      "length": 9281368,
+      "edSignature": "n8XTiNm5S1JVXMshxU1qelDfcuEKgvvBwIUQ9kh9ToVbYmmOhACu9bZOvIhE6BAbnHwFgqUkcGkvbFlHy0uDAQ==",
+      "minimumSystemVersion": "15.0",
+      "notes": "StorePeak 1.0.0 beta 6\n\n- Competitors' keywords show 20 at a time; \"Show 20 more\" adds the next 20 and tells you how many lookups are left today.\n- A competitor keyword without a popularity value now says why: Measuring…, Unknown, or — when today's lookups are used up.\n- The keyword panel's loading indicator no longer overlaps the close button.\n- A nicer installer window."
     }
   ]
 }
