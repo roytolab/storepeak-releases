@@ -1,0 +1,15 @@
+{
+  "releases": [
+    {
+      "version": "1.0.0-beta1",
+      "build": "202612201147",
+      "channel": "beta",
+      "publishedAt": "2026-12-20T11:56:44.900Z",
+      "downloadUrl": "https://github.com/roytolab/storepeak-releases/releases/download/v1.0.0-beta1/StorePeak.dmg",
+      "length": 9228342,
+      "edSignature": "hNr+EAkBIT79D05f6nuGV1hmPIGLrSL1Xk26/QX0GvPJcsbMtnTHS/p85eBchsnoRP0w8PJwKm861OdMxwSCDQ==",
+      "minimumSystemVersion": "15.0",
+      "notes": "First test build of StorePeak\n\n- Test release to check signing, notarization and Sparkle updates end to end."
+    }
+  ]
+}
