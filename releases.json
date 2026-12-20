@@ -43,6 +43,17 @@
       "edSignature": "l1/z9TiVog1h32BgnrA8esn/gGC/GPQyrqNCYTQwDMKl7H4w2HjLNgZYYyp/54OYkvSJwkrcCfDY89Cy6N+pAA==",
       "minimumSystemVersion": "15.0",
       "notes": "StorePeak 1.0.0 beta 4\n\n- Fixes StorePeak freezing after a while when \"Share anonymous usage data\" is on.\n- StorePeak checks for updates every 6 hours instead of once a day."
+    },
+    {
+      "version": "1.0.0-beta5",
+      "build": "202612201707",
+      "channel": "beta",
+      "publishedAt": "2026-12-20T17:17:57.637Z",
+      "downloadUrl": "https://github.com/roytolab/storepeak-releases/releases/download/v1.0.0-beta5/StorePeak.dmg",
+      "length": 9234202,
+      "edSignature": "zmV6xk50Km5XbRLmiG1dWkQlmPiV2J9eVmCvQj6V2uVuLSuIou82wSAWV6IHWizBQuZII4mY6xufhXBApq6rBA==",
+      "minimumSystemVersion": "15.0",
+      "notes": "StorePeak 1.0.0 beta 5\n\n- Fixes StorePeak freezing after \"Share anonymous usage data\" was turned on in Settings.\n- Turning on crash reports or usage data in Settings now takes effect right away."
     }
   ]
 }

@@ -3,6 +3,15 @@
   <channel>
     <title>StorePeak</title>
     <item>
+      <title>Version 1.0.0-beta5</title>
+      <pubDate>Sun, 20 Dec 2026 17:17:57 GMT</pubDate>
+      <sparkle:version>202612201707</sparkle:version>
+      <sparkle:shortVersionString>1.0.0-beta5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>StorePeak 1.0.0 beta 5</p><ul><li>Fixes StorePeak freezing after &quot;Share anonymous usage data&quot; was turned on in Settings.</li><li>Turning on crash reports or usage data in Settings now takes effect right away.</li></ul>]]></description>
+      <enclosure url="https://github.com/roytolab/storepeak-releases/releases/download/v1.0.0-beta5/StorePeak.dmg" length="9234202" type="application/octet-stream" sparkle:edSignature="zmV6xk50Km5XbRLmiG1dWkQlmPiV2J9eVmCvQj6V2uVuLSuIou82wSAWV6IHWizBQuZII4mY6xufhXBApq6rBA=="/>
+    </item>
+    <item>
       <title>Version 1.0.0-beta4</title>
       <pubDate>Sun, 20 Dec 2026 16:55:04 GMT</pubDate>
       <sparkle:version>202612201643</sparkle:version>
