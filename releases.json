@@ -21,6 +21,17 @@
       "edSignature": "GERzPB+Wj9A4+edvY9GxpUy3AqFV8YpQ+vyQVVuvZSt+xHX2A3erM3p9s27Ej+LVuhYVEz9uFCF+aH06tth/Dw==",
       "minimumSystemVersion": "15.0",
       "notes": "StorePeak 1.0.0 beta 2\n\n- The keyword table shows general difficulty; your app's difficulty is in the keyword's detail panel.\n- Popularity shows \"Unknown\" instead of \"Measuring…\" forever when it can't be measured right now.\n- Settings shows what your subscription is, even for plans without a payment.\n- Small fixes on the sign-in screen and the App Store card."
+    },
+    {
+      "version": "1.0.0-beta3",
+      "build": "202612201603",
+      "channel": "beta",
+      "publishedAt": "2026-12-20T16:12:39.454Z",
+      "downloadUrl": "https://github.com/roytolab/storepeak-releases/releases/download/v1.0.0-beta3/StorePeak.dmg",
+      "length": 9227363,
+      "edSignature": "mPxSSTulvcQPyV/zmg06K1CcC6kNOGe+TTcnOkSWFtxStIi5ffb/7MamHVEEZQkAbTUZ2HV1s0CnGefxhjq/Aw==",
+      "minimumSystemVersion": "15.0",
+      "notes": "StorePeak 1.0.0 beta 3\n\n- Crash reports and anonymous usage data now work when you allow them (Settings → Privacy). Neither sends keyword text, app names or anything personal."
     }
   ]
 }
