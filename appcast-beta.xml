@@ -3,6 +3,15 @@
   <channel>
     <title>StorePeak</title>
     <item>
+      <title>Version 1.0.0-beta7</title>
+      <pubDate>Mon, 21 Dec 2026 09:46:39 GMT</pubDate>
+      <sparkle:version>202612210935</sparkle:version>
+      <sparkle:shortVersionString>1.0.0-beta7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>StorePeak 1.0.0 beta 7</p><ul><li>Track keywords in any country. Pick a country from the app page and add keywords there. Countries that already have keywords are listed first, with their keyword count.</li><li>Plans now differ only in how many keywords you track: Free 10, Indie 250, Pro unlimited. A keyword tracked in two countries counts as two.</li><li>Right-click keywords and choose &quot;Add to Other Countries…&quot; to track them in more countries at once. Countries where you already track the same keyword are skipped.</li><li>Adding an app no longer asks for countries. It starts with the country you searched in.</li><li>Keyword suggestions have a checkbox on each row, and their popularity appears as soon as it is measured.</li><li>Reviews are collected again: Apple's review feed had started returning empty pages.</li></ul>]]></description>
+      <enclosure url="https://github.com/roytolab/storepeak-releases/releases/download/v1.0.0-beta7/StorePeak.dmg" length="9356633" type="application/octet-stream" sparkle:edSignature="M+gWVNkmwQPXgei0Ob5A8VL1zPFAj8yg0Em9chq55NOfmSJUFrATE8/6+Gveri7cUo3I5D/pSLX6yQAPEvpBDQ=="/>
+    </item>
+    <item>
       <title>Version 1.0.0-beta6</title>
       <pubDate>Sun, 20 Dec 2026 18:49:48 GMT</pubDate>
       <sparkle:version>202612201839</sparkle:version>
