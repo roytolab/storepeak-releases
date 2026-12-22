@@ -87,6 +87,17 @@
       "edSignature": "d+S9gVW/OAB48yZCwNup6L2AfJxIzjzfi93GoaGaVoqtZzZkQDXW664y5IpN4FIEYpRYBDVK10ieYtuEZyToBw==",
       "minimumSystemVersion": "15.0",
       "notes": "StorePeak 1.0.0 beta 8\n\n- New Starter plan: $8 a month ($80 a year) for unlimited apps and keywords in every country, with a few AI writing uses a month. Indie and Pro also track unlimited keywords now.\n- The Upgrade window shows Starter, Indie and Pro side by side.\n- \"Connect…\" on the Metadata tab now opens Settings on the App Store Connect tab.\n- Reviews are collected from a more reliable Apple source, so Reviews & Gaps fills up again."
+    },
+    {
+      "version": "1.0.0-beta9",
+      "build": "202612220923",
+      "channel": "beta",
+      "publishedAt": "2026-12-22T09:34:45.289Z",
+      "downloadUrl": "https://github.com/roytolab/storepeak-releases/releases/download/v1.0.0-beta9/StorePeak.dmg",
+      "length": 9370457,
+      "edSignature": "nR22NKoRcCQKgZkMP6klQ40O8uPkUrPQd7q+cmyyIXCcDStAUJcyuepudXQ6/t7Z00nI0DLMZBVC7VP/cfESDw==",
+      "minimumSystemVersion": "15.0",
+      "notes": "StorePeak 1.0.0 beta 9\n\n- You stay signed in between launches. Each server keeps its own session, so the app no longer asks for a sign-in code again after switching between builds."
     }
   ]
 }
