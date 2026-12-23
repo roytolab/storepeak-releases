@@ -3,6 +3,15 @@
   <channel>
     <title>StorePeak</title>
     <item>
+      <title>Version 1.0.0-beta10</title>
+      <pubDate>Wed, 23 Dec 2026 09:30:21 GMT</pubDate>
+      <sparkle:version>202612230919</sparkle:version>
+      <sparkle:shortVersionString>1.0.0-beta10</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>StorePeak 1.0.0 beta 10</p><ul><li>Not on the App Store yet? Add your app as a temporary app by name and track its keywords before launch. Once it is live, right-click it in the sidebar and choose Link to App Store App…; its keywords, notes, tags and competitors stay.</li><li>Keywords where your app already ranks in the top 10 show &quot;In top 10&quot; and your rank instead of a chance to get there.</li><li>The Label column no longer overlaps the next row when a label takes two lines.</li><li>App Store Connect is hidden for now; it will come back in a later version.</li><li>Crash reports are off on first launch until you turn them on.</li></ul>]]></description>
+      <enclosure url="https://github.com/roytolab/storepeak-releases/releases/download/v1.0.0-beta10/StorePeak.dmg" length="9379160" type="application/octet-stream" sparkle:edSignature="k8HaUFOndRzs3An+4484I6OcRv13pu3O/fO2dMQOqnwSqQo6ZuzKDYcvEo88yscIP7UUooLkbyzVcUa+VnsnBQ=="/>
+    </item>
+    <item>
       <title>Version 1.0.0-beta9</title>
       <pubDate>Tue, 22 Dec 2026 09:34:45 GMT</pubDate>
       <sparkle:version>202612220923</sparkle:version>
