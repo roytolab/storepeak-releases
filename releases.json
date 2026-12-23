@@ -109,6 +109,17 @@
       "edSignature": "k8HaUFOndRzs3An+4484I6OcRv13pu3O/fO2dMQOqnwSqQo6ZuzKDYcvEo88yscIP7UUooLkbyzVcUa+VnsnBQ==",
       "minimumSystemVersion": "15.0",
       "notes": "StorePeak 1.0.0 beta 10\n\n- Not on the App Store yet? Add your app as a temporary app by name and track its keywords before launch. Once it is live, right-click it in the sidebar and choose Link to App Store App…; its keywords, notes, tags and competitors stay.\n- Keywords where your app already ranks in the top 10 show \"In top 10\" and your rank instead of a chance to get there.\n- The Label column no longer overlaps the next row when a label takes two lines.\n- App Store Connect is hidden for now; it will come back in a later version.\n- Crash reports are off on first launch until you turn them on."
+    },
+    {
+      "version": "1.0.0-beta11",
+      "build": "202612231354",
+      "channel": "beta",
+      "publishedAt": "2026-12-23T14:03:27.902Z",
+      "downloadUrl": "https://github.com/roytolab/storepeak-releases/releases/download/v1.0.0-beta11/StorePeak.dmg",
+      "length": 9383256,
+      "edSignature": "w8ghCJoq+aQhDJAd/7XItRt2eJf6E4cAhyZwNd40InT9a27ndxLgcalvGGCvHRngkt8l5FdRDDcDmiHTwVXnBg==",
+      "minimumSystemVersion": "15.0",
+      "notes": "StorePeak 1.0.0 beta 11\n\n- StorePeak now checks for updates every time it opens, so new versions reach you the same day.\n- Settings → General has a new \"Check for updates automatically\" switch."
     }
   ]
 }

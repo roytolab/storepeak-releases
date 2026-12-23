@@ -3,6 +3,15 @@
   <channel>
     <title>StorePeak</title>
     <item>
+      <title>Version 1.0.0-beta11</title>
+      <pubDate>Wed, 23 Dec 2026 14:03:27 GMT</pubDate>
+      <sparkle:version>202612231354</sparkle:version>
+      <sparkle:shortVersionString>1.0.0-beta11</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>StorePeak 1.0.0 beta 11</p><ul><li>StorePeak now checks for updates every time it opens, so new versions reach you the same day.</li><li>Settings → General has a new &quot;Check for updates automatically&quot; switch.</li></ul>]]></description>
+      <enclosure url="https://github.com/roytolab/storepeak-releases/releases/download/v1.0.0-beta11/StorePeak.dmg" length="9383256" type="application/octet-stream" sparkle:edSignature="w8ghCJoq+aQhDJAd/7XItRt2eJf6E4cAhyZwNd40InT9a27ndxLgcalvGGCvHRngkt8l5FdRDDcDmiHTwVXnBg=="/>
+    </item>
+    <item>
       <title>Version 1.0.0-beta10</title>
       <pubDate>Wed, 23 Dec 2026 09:30:21 GMT</pubDate>
       <sparkle:version>202612230919</sparkle:version>
