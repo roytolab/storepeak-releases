@@ -3,6 +3,15 @@
   <channel>
     <title>StorePeak</title>
     <item>
+      <title>Version 1.0.0-beta13</title>
+      <pubDate>Wed, 30 Dec 2026 07:26:12 GMT</pubDate>
+      <sparkle:version>202612300721</sparkle:version>
+      <sparkle:shortVersionString>1.0.0-beta13</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>StorePeak 1.0.0 beta 13</p><ul><li>A &quot;Public Beta&quot; label at the bottom of the sidebar, with Send Feedback to mail us what works and what doesn't.</li></ul>]]></description>
+      <enclosure url="https://github.com/roytolab/storepeak-releases/releases/download/v1.0.0-beta13/StorePeak.dmg" length="9435993" type="application/octet-stream" sparkle:edSignature="aEK4n9y7AfcM6p6dNxQyDJ57cq22GPV4zr/whHcy+Hn+rvn98FzRkrtws9A5lJCKoNrAL4m68hS+n0k2sR2rCA=="/>
+    </item>
+    <item>
       <title>Version 1.0.0-beta12</title>
       <pubDate>Wed, 30 Dec 2026 07:06:39 GMT</pubDate>
       <sparkle:version>202612300701</sparkle:version>

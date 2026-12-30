@@ -131,6 +131,17 @@
       "edSignature": "fPzDK8+VglYShqtGyni3lQ8NtcDiHw0L/2zGzW3QEykLmIHnfAHvxvCw+dLOfhitd1J1Zmb8mb8YrOVw7r2GAw==",
       "minimumSystemVersion": "15.0",
       "notes": "StorePeak 1.0.0 beta 12\n\n- Reviews says when reviews are still being collected, so a new app no longer looks like it has none. The list fills in by itself as reviews arrive.\n- With Reviews & Gaps open, the country menu lists only countries that have reviews, with how many each has."
+    },
+    {
+      "version": "1.0.0-beta13",
+      "build": "202612300721",
+      "channel": "beta",
+      "publishedAt": "2026-12-30T07:26:12.989Z",
+      "downloadUrl": "https://github.com/roytolab/storepeak-releases/releases/download/v1.0.0-beta13/StorePeak.dmg",
+      "length": 9435993,
+      "edSignature": "aEK4n9y7AfcM6p6dNxQyDJ57cq22GPV4zr/whHcy+Hn+rvn98FzRkrtws9A5lJCKoNrAL4m68hS+n0k2sR2rCA==",
+      "minimumSystemVersion": "15.0",
+      "notes": "StorePeak 1.0.0 beta 13\n\n- A \"Public Beta\" label at the bottom of the sidebar, with Send Feedback to mail us what works and what doesn't."
     }
   ]
 }
