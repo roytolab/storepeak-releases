@@ -3,6 +3,15 @@
   <channel>
     <title>StorePeak</title>
     <item>
+      <title>Version 1.0.0-beta12</title>
+      <pubDate>Wed, 30 Dec 2026 07:06:39 GMT</pubDate>
+      <sparkle:version>202612300701</sparkle:version>
+      <sparkle:shortVersionString>1.0.0-beta12</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>StorePeak 1.0.0 beta 12</p><ul><li>Reviews says when reviews are still being collected, so a new app no longer looks like it has none. The list fills in by itself as reviews arrive.</li><li>With Reviews &amp; Gaps open, the country menu lists only countries that have reviews, with how many each has.</li></ul>]]></description>
+      <enclosure url="https://github.com/roytolab/storepeak-releases/releases/download/v1.0.0-beta12/StorePeak.dmg" length="9426264" type="application/octet-stream" sparkle:edSignature="fPzDK8+VglYShqtGyni3lQ8NtcDiHw0L/2zGzW3QEykLmIHnfAHvxvCw+dLOfhitd1J1Zmb8mb8YrOVw7r2GAw=="/>
+    </item>
+    <item>
       <title>Version 1.0.0-beta11</title>
       <pubDate>Wed, 23 Dec 2026 14:03:27 GMT</pubDate>
       <sparkle:version>202612231354</sparkle:version>
