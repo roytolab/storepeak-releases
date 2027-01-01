@@ -142,6 +142,17 @@
       "edSignature": "aEK4n9y7AfcM6p6dNxQyDJ57cq22GPV4zr/whHcy+Hn+rvn98FzRkrtws9A5lJCKoNrAL4m68hS+n0k2sR2rCA==",
       "minimumSystemVersion": "15.0",
       "notes": "StorePeak 1.0.0 beta 13\n\n- A \"Public Beta\" label at the bottom of the sidebar, with Send Feedback to mail us what works and what doesn't."
+    },
+    {
+      "version": "1.0.0-beta14",
+      "build": "202701011707",
+      "channel": "beta",
+      "publishedAt": "2027-01-01T17:13:42.781Z",
+      "downloadUrl": "https://github.com/roytolab/storepeak-releases/releases/download/v1.0.0-beta14/StorePeak.dmg",
+      "length": 9431384,
+      "edSignature": "BmjSeHVGcOPMX1Z+Mp/SzTxlaEO0547PMOdGd+Y8qrf9VlaHWyA6x+5s1Cz0RNhWLz50qUAoEhq92cQAXVAlDg==",
+      "minimumSystemVersion": "15.0",
+      "notes": "StorePeak 1.0.0 beta 14\n\n- The crash report and usage data choice is now part of the welcome window instead of a separate window. Both stay off unless you tick them."
     }
   ]
 }

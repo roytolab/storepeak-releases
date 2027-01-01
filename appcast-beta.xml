@@ -3,6 +3,15 @@
   <channel>
     <title>StorePeak</title>
     <item>
+      <title>Version 1.0.0-beta14</title>
+      <pubDate>Fri, 01 Jan 2027 17:13:42 GMT</pubDate>
+      <sparkle:version>202701011707</sparkle:version>
+      <sparkle:shortVersionString>1.0.0-beta14</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>StorePeak 1.0.0 beta 14</p><ul><li>The crash report and usage data choice is now part of the welcome window instead of a separate window. Both stay off unless you tick them.</li></ul>]]></description>
+      <enclosure url="https://github.com/roytolab/storepeak-releases/releases/download/v1.0.0-beta14/StorePeak.dmg" length="9431384" type="application/octet-stream" sparkle:edSignature="BmjSeHVGcOPMX1Z+Mp/SzTxlaEO0547PMOdGd+Y8qrf9VlaHWyA6x+5s1Cz0RNhWLz50qUAoEhq92cQAXVAlDg=="/>
+    </item>
+    <item>
       <title>Version 1.0.0-beta13</title>
       <pubDate>Wed, 30 Dec 2026 07:26:12 GMT</pubDate>
       <sparkle:version>202612300721</sparkle:version>
